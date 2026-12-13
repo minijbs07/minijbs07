@@ -1,38 +1,46 @@
-# My Personal README
+# Hi, I'm Javier 👋
 
-Hello there! 👋 I'm Javier, and I'm thrilled to welcome you to my GitHub profile. Here, I share my journey, interests, and the things that keep me inspired and curious. Let me give you a glimpse into who I am:
+I'm a second-year Telecommunications Engineering student at the University of Cantabria and an independent iOS developer based in Santander, Spain.
 
-## About Me
-I believe my defining quality is my ability to bring people together. Whether in the realm of academics or leisure, I pride myself on being a catalyst for the interests of those who share these contexts with me. I am a highly sociable individual, always open to observing, listening, sharing, and learning.
-
-I consider myself a naturally curious person with a keen interest in various domains. I go beyond the necessary and am particularly passionate about Information Technology and Communication. Specifically, I'm fascinated by integrating AI into diverse software and apps. Additionally, I have a strong interest in digital audio and video editing across various platforms, and I'm comfortable working with any currently available operating system.
-
-I'm also curious about foreign languages. While I study English and German at my school, my interest in English goes beyond the expectations for a regular academic subject. I recognize its indispensable role in my future professional endeavors and am dedicated to mastering it.
-
-Guided by the values instilled in me at home, I prioritize education, respect, and prudence in navigating life, applying these principles consistently in my behavior.
+I'm interested in software development, artificial intelligence, telecommunications, electronics and automation. I enjoy building my own projects, experimenting with new technologies and learning how things work.
 
 ## Education
-**CC VERDEMAR**  
-*September 15, 2011 – June 30, 2022*  
 
-**IES LA ALBERICIA**  
-*September 15, 2022 - Present*
+- **University of Cantabria** — Telecommunications Engineering (2025 – Present)
+- **IES La Albericia** (2022 – 2025)
+- **CC Verdemar** (2011 – 2022)
+
+## Projects
+
+- **[BusGo!](https://javib.es/busgo-web)** — Real-time public transport information for iOS.
+- **[FoodGo!](https://apps.apple.com/es/app/foodgo/id6761990334)** — Native iOS application.
+- **FashionOutfits** — AI-powered fashion and computer vision project.
+
+## Technologies & Interests
+
+- Swift, SwiftUI and the Apple ecosystem
+- Artificial intelligence and machine learning
+- APIs, Docker and self-hosting
+- Home Assistant and n8n
+- Arduino, Raspberry Pi and electronics
+- VHDL and digital systems
+- Telecommunications and networking
 
 ## Languages
-- English (B2)
-- German (A2)
 
-## Sports
-- Judo (Blue belt)
-- Swimming
-
-## Musical Studies
-- Electric Guitar (1 year)
-- Piano (2 years)
+- Spanish — Native
+- English — Cambridge B2, preparing for C1
+- German — A2
 
 ## Hobbies
-- Technology
-- Traveling
-- Music
 
-Feel free to explore my repositories, and don't hesitate to reach out if you share similar interests or have exciting collaborations in mind. Let's connect and create something amazing together! 🚀
+- Technology and programming
+- Music and audio production
+- Fitness and sports
+- Travelling
+- History
+- Photography and video production
+
+## Contact
+
+🌐 [javib.es](https://javib.es/me)
