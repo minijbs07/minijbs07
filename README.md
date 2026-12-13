@@ -12,7 +12,7 @@ I'm interested in software development, artificial intelligence, telecommunicati
 
 ## Projects
 
-- **[BusGo!]([https://javib.es/busgo-web](https://javib.es/bg/))** — Real-time public transport information for iOS.
+- **[BusGo!](https://javib.es/bg/)** — Real-time public transport information for iOS.
 - **[FoodGo!](https://apps.apple.com/es/app/foodgo/id6761990334)** — Native iOS application.
 - **FashionOutfits** — AI-powered fashion and computer vision project.
 
