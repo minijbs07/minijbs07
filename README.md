@@ -29,7 +29,7 @@ I'm interested in software development, artificial intelligence, telecommunicati
 ## Languages
 
 - Spanish — Native
-- English — Cambridge B2, preparing for C1
+- English — Cambridge C1, preparing for C2
 - German — A2
 
 ## Hobbies
